@@ -1,5 +1,5 @@
 # IoTStudio Arduino SDK 0.1.0 — development preview
-Designed for IoT Studio draft protocol 0.1 (Mohammad Shoaib). Read-only telemetry; no physical commands, networking or authentication. Host C++ tests passed; Arduino core compilation and hardware tests are pending. No third-party dependencies. Not yet published in Arduino Library Manager; licensing for public redistribution remains to be selected by the project owner.
+Designed for IoT Studio draft protocol 0.1 (Mohammad Shoaib). Read-only telemetry; no physical commands, networking or authentication. Host C++ tests passed; Arduino core compilation and hardware tests are pending. No third-party dependencies. Not yet published in Arduino Library Manager; licensed under the MIT License.
 
 ## Installation
 In Arduino IDE: Sketch > Include Library > Add .ZIP Library, select IoTStudio-0.1.0.zip. File > Examples > IoTStudio > TelemetryDemo or TypedTelemetry. Select your installed board core and click Verify. Hardware is not needed for Verify. For later bench testing use only a USB-connected board, no external wiring, and close the Serial Monitor before opening IoT Studio. Set USB Serial to 9600 baud, add a session and select the board's port. Inspect for declared firmware identity and live simulated readings.
